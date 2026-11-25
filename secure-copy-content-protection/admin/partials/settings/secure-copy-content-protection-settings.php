@@ -126,6 +126,16 @@ $enable_ays_sccp_bc_cont_border_width_mobile = $block_content['enable_bc_cont_bo
 // Block content box Container border width Mobile
 $ays_sccp_bc_cont_border_width_mobile = isset( $block_content['bc_cont_border_width_mobile'] ) && $block_content['bc_cont_border_width_mobile'] != '' ? esc_attr( $block_content['bc_cont_border_width_mobile'] ) : $ays_sccp_bc_cont_border_width;
 
+// Block content Container border radius
+$ays_sccp_bc_cont_border_radius = (isset($block_content['bc_cont_border_radius']) && $block_content['bc_cont_border_radius'] != '') ? $block_content['bc_cont_border_radius'] : '0';
+
+// Enable Block content Container border radius Mobile
+$block_content['enable_bc_cont_border_radius_mobile'] = isset( $block_content['enable_bc_cont_border_radius_mobile'] ) && $block_content['enable_bc_cont_border_radius_mobile'] == 'off' ? 'off' : 'on';
+$enable_ays_sccp_bc_cont_border_radius_mobile = $block_content['enable_bc_cont_border_radius_mobile'] == 'on' ?  true : false;
+
+// Block content box Container border radius Mobile
+$ays_sccp_bc_cont_border_radius_mobile = isset( $block_content['bc_cont_border_radius_mobile'] ) && $block_content['bc_cont_border_radius_mobile'] != '' ? esc_attr( $block_content['bc_cont_border_radius_mobile'] ) : $ays_sccp_bc_cont_border_radius;
+
 // Block content icon image
 $sccp_bc_icon_image = isset($block_content["bc_icon_image"]) || !empty($block_content["bc_icon_image"]) ? $block_content["bc_icon_image"] : '';
 
@@ -2404,7 +2414,7 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
 	                                    </div>
                                     </label>
                                     <hr>
-                                    <div class="ays_toggle_target ays_sccp_sub_button_text_mobile_container" style=" <?php echo ( $enable_sccp_bc_psw_place_text_mobile ) ? '' : 'display:none'; ?>">
+                                    <div class="ays_toggle_target ays_sccp_bc_button_text_mobile_container" style=" <?php echo ( $enable_sccp_bc_psw_place_text_mobile ) ? '' : 'display:none'; ?>">
                                         <label>
 	                                        <div class="ays_sccp_current_device_name show" style="text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('Mobile', 'secure-copy-content-protection'); ?></div>
 	                                        <input type="text" name="ays_sccp_bc_psw_place_text_mobile" id="ays_sccp_bc_psw_place_text_mobile" class="ays-text-input ays-text-input-short" value="<?php echo $sccp_bc_psw_place_text_mobile; ?>">
@@ -2527,7 +2537,7 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
 	                                    </div>
                                     </label>
                                     <hr>
-                                    <div class="ays_toggle_target ays_sccp_sub_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_cont_border_width_mobile ) ? '' : 'display:none'; ?>">
+                                    <div class="ays_toggle_target ays_sccp_bc_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_cont_border_width_mobile ) ? '' : 'display:none'; ?>">
                                         <label>
 	                                        <div class="ays_sccp_current_device_name show" style="text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('Mobile', 'secure-copy-content-protection'); ?></div>
 	                                        <div class="ays_sccp_display_flex">
@@ -2546,6 +2556,52 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
                                     </div>
                                 </div>
                             </div>                      
+                        </div>
+                        <hr/>
+                        <div class="form-group row">
+                            <div class="col-sm-4">
+                                <label for='ays_sccp_bc_cont_border_radius'>
+                                    <?php echo esc_html__('Block content container border radius', 'secure-copy-content-protection'); ?>
+                                    <a class="ays_help" data-toggle="tooltip" title="<?php echo esc_attr__('Block content container border radius in pixels. It accepts only numeric values.','secure-copy-content-protection'); ?>">
+                                        <i class="ays_fa ays_fa_info_circle"></i>
+                                    </a>
+                                </label>
+                            </div>
+                            <div class="col-sm-8 ays_divider_left">
+                                <div class="ays_toggle_mobile_parent">
+                                	<label>
+	                                    <div>
+	                                        <div class="ays_sccp_current_device_name ays_sccp_current_device_name_pc_default_on ays_sccp_current_device_name_pc show ays_toggle_target" style="<?php echo ($enable_ays_sccp_bc_cont_border_radius_mobile) ? '' : 'display: none;' ?> text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('PC', 'secure-copy-content-protection'); ?></div>
+	                                        <div class="ays_sccp_display_flex">
+				                                <div>
+				                                   <input type="number" class="ays-text-input ays-text-input-short" id='ays_sccp_bc_cont_border_radius' data-alpha="true" name='ays_sccp_bc_cont_border_radius' value="<?php echo $ays_sccp_bc_cont_border_radius; ?>"/>
+				                                </div>
+				                                <div class="ays_sccp_dropdown_max_width">
+				                                    <input type="text" value="px" class="ays-sccp-form-hint-for-size" disabled="">
+				                                </div>
+				                            </div>
+	                                    </div>
+                                    </label>
+                                    <hr>
+                                    <div class="ays_toggle_target ays_sccp_bc_cont_border_radius_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_cont_border_radius_mobile ) ? '' : 'display:none'; ?>">
+                                        <label>
+	                                        <div class="ays_sccp_current_device_name show" style="text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('Mobile', 'secure-copy-content-protection'); ?></div>
+	                                        <div class="ays_sccp_display_flex">
+				                                <div>
+				                                   <input type="number" class="ays-text-input ays-text-input-short" id='ays_sccp_bc_cont_border_radius_mobile' data-alpha="true" name='ays_sccp_bc_cont_border_radius_mobile' value="<?php echo $ays_sccp_bc_cont_border_radius_mobile; ?>"/>
+				                                </div>
+				                                <div class="ays_sccp_dropdown_max_width">
+				                                    <input type="text" value="px" class="ays-sccp-form-hint-for-size" disabled="">
+				                                </div>
+				                            </div>
+			                            </label>
+                                    </div>
+                                    <div class="ays_sccp_mobile_settings_container">
+                                        <input type="checkbox" class="ays_toggle_mobile_checkbox" id="enable_ays_sccp_bc_cont_border_radius_mobile" name="enable_ays_sccp_bc_cont_border_radius_mobile" <?php echo $enable_ays_sccp_bc_cont_border_radius_mobile ? 'checked' : '' ?>>
+                                        <label for="enable_ays_sccp_bc_cont_border_radius_mobile" ><?php echo esc_html__('Use a different setting for Mobile', 'secure-copy-content-protection'); ?></label>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <hr/>
                         <div class="form-group row">
@@ -2573,7 +2629,7 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
 	                                    </div>
                                     </label>
                                     <hr>
-                                    <div class="ays_toggle_target ays_sccp_sub_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_input_width_mobile ) ? '' : 'display:none'; ?>">
+                                    <div class="ays_toggle_target ays_sccp_bc_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_input_width_mobile ) ? '' : 'display:none'; ?>">
                                         <label>
 	                                        <div class="ays_sccp_current_device_name show" style="text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('Mobile', 'secure-copy-content-protection'); ?></div>
 	                                        <div class="ays_sccp_display_flex">
@@ -2619,7 +2675,7 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
 	                                    </div>
                                     </label>
                                     <hr>
-                                    <div class="ays_toggle_target ays_sccp_sub_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_input_font_size_mobile ) ? '' : 'display:none'; ?>">
+                                    <div class="ays_toggle_target ays_sccp_bc_cont_border_width_mobile_container" style=" <?php echo ( $enable_ays_sccp_bc_input_font_size_mobile ) ? '' : 'display:none'; ?>">
                                         <label>
 	                                        <div class="ays_sccp_current_device_name show" style="text-align: center; margin-bottom: 10px; max-width: 200px;"><?php echo esc_html__('Mobile', 'secure-copy-content-protection'); ?></div>
 	                                        <div class="ays_sccp_display_flex">
@@ -3060,7 +3116,7 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
 			                                    </div>
 			                                    <div class="ays_sccp_mobile_settings_container">
 			                                        <input type="checkbox" class="ays_toggle_mobile_checkbox" id="enable_ays_bc_btn_padding_mobile" name="enable_ays_bc_btn_padding_mobile" <?php echo $enable_ays_bc_btn_padding_mobile ? 'checked' : '' ?>>
-			                                        <label for="enable_ays_sub_btn_padding_mobile" ><?php echo esc_html__('Use a different setting for Mobile', 'secure-copy-content-protection'); ?></label>
+			                                        <label for="enable_ays_bc_btn_padding_mobile" ><?php echo esc_html__('Use a different setting for Mobile', 'secure-copy-content-protection'); ?></label>
 			                                    </div>
 			                                </div>                                            
                                         </div>

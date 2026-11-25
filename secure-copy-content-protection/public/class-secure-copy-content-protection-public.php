@@ -893,6 +893,19 @@ class Secure_Copy_Content_Protection_Public {
             $bc_cont_border_width_mobile = $bc_cont_border_width;
         }
 
+        // Block content Container border radius
+		$bc_cont_border_radius = (isset($block_content_settings['bc_cont_border_radius']) && $block_content_settings['bc_cont_border_radius'] != '') ? 'border-radius: '. $block_content_settings['bc_cont_border_radius'] .'px;': '';
+
+		// Block content box Enable Container border radius Mobile
+        $block_content_settings['enable_bc_cont_border_radius_mobile'] = ( isset( $block_content_settings['enable_bc_cont_border_radius_mobile'] ) && $block_content_settings['enable_bc_cont_border_radius_mobile'] == 'off') ? false : true;
+        
+        // Block content box Container border radius Mobile
+        if ( $block_content_settings['enable_bc_cont_border_radius_mobile'] ) {
+            $bc_cont_border_radius_mobile = ( isset( $block_content_settings['bc_cont_border_radius_mobile'] ) && $block_content_settings['bc_cont_border_radius_mobile'] != '' ) ?  'border-radius: '. $block_content_settings['bc_cont_border_radius_mobile'] .'px !important;' : $bc_cont_border_radius;
+        } else {
+            $bc_cont_border_radius_mobile = $bc_cont_border_radius;
+        }
+
 		// Block content Container border color
 		$ays_sccp_bc_cont_border_color = (isset($block_content_settings['bc_cont_border_color']) && $block_content_settings['bc_cont_border_color'] != '') ? stripslashes( esc_attr( $block_content_settings['bc_cont_border_color'] ) ) : '#c5c5c5';
 
@@ -1060,7 +1073,7 @@ class Secure_Copy_Content_Protection_Public {
 		$sccp_bc_btn_border_color = $ays_sccp_enable_bc_btn_style ? 'border-color:'.$ays_sccp_bc_btn_border_color.';' : '';
 		$sccp_bc_btn_border_color_mobile = $ays_sccp_enable_bc_btn_style ? 'border-color:'.$ays_sccp_bc_btn_border_color_mobile.' !important;' : '';
 
-        $cont_bc_div = 'style="'.$bc_width.' '.$bc_text_color.' '.$bc_bg_color.' '.$sccp_bc_bg_image.' '.$sccp_bc_bg_image_position.' '.$ays_sccp_bc_cont_border_styles.'"';
+        $cont_bc_div = 'style="'.$bc_width.' '.$bc_text_color.' '.$bc_bg_color.' '.$sccp_bc_bg_image.' '.$sccp_bc_bg_image_position.' '.$bc_cont_border_radius.' '.$ays_sccp_bc_cont_border_styles.'"';
 
         // Block content Buttons Left / Right padding
         $sccp_bc_btn_left_right_padding = '10px';
@@ -1202,6 +1215,7 @@ class Secure_Copy_Content_Protection_Public {
 	                        		'. $bc_bg_color_mobile .';
 	                        		'. $bc_bg_image_position_mobile .';
 	                        		'. $ays_sccp_bc_cont_border_styles_mobile .';
+	                        		'. $bc_cont_border_radius_mobile .';
 	                        	}
 	                        	.conblock_div input[type="submit"] {
 	                        		'. $sccp_bc_mobile_btn_size .'

@@ -418,6 +418,15 @@ class Sccp_Settings_Actions {
             // Block content Container border width Mobile
             $bc_cont_border_width_mobile = isset( $data['ays_sccp_bc_cont_border_width_mobile'] ) && $data['ays_sccp_bc_cont_border_width_mobile'] != '' ? sanitize_text_field( $data['ays_sccp_bc_cont_border_width_mobile'] ) : '4';
 
+            // Block content Container border radius
+            $bc_cont_border_radius = (isset($data['ays_sccp_bc_cont_border_radius']) && sanitize_text_field( $data['ays_sccp_bc_cont_border_radius'] ) != "") ? sanitize_text_field( $data['ays_sccp_bc_cont_border_radius'] ) : '0';
+
+            // Enable Block content Container border radius Mobile
+            $enable_bc_cont_border_radius_mobile = isset( $data['enable_ays_sccp_bc_cont_border_radius_mobile'] ) && $data['enable_ays_sccp_bc_cont_border_radius_mobile'] == 'on' ? 'on' : 'off';
+
+            // Block content Container border radius Mobile
+            $bc_cont_border_radius_mobile = isset( $data['ays_sccp_bc_cont_border_radius_mobile'] ) && $data['ays_sccp_bc_cont_border_radius_mobile'] != '' ? sanitize_text_field( $data['ays_sccp_bc_cont_border_radius_mobile'] ) : '0';
+
             // Block content box Add Icon
             $ays_bc_icon_img = isset($data['ays_sccp_bc_icon_image']) && $data['ays_sccp_bc_icon_image'] !== '' ? esc_url_raw( sanitize_text_field( $data['ays_sccp_bc_icon_image'] ) ) : '';
 
@@ -553,6 +562,9 @@ class Sccp_Settings_Actions {
                 "bc_cont_border_width"                      => $bc_cont_border_width,
                 "enable_bc_cont_border_width_mobile"        => $enable_bc_cont_border_width_mobile,
                 "bc_cont_border_width_mobile"               => $bc_cont_border_width_mobile,
+                "bc_cont_border_radius"                     => $bc_cont_border_radius,
+                "enable_bc_cont_border_radius_mobile"       => $enable_bc_cont_border_radius_mobile,
+                "bc_cont_border_radius_mobile"              => $bc_cont_border_radius_mobile,
                 "bc_icon_image"                             => $ays_bc_icon_img,
                 "bc_cont_input_width"                       => $ays_sccp_bc_input_width,
                 "enable_bc_cont_input_width_mobile"         => $enable_ays_sccp_bc_input_width_mobile,
