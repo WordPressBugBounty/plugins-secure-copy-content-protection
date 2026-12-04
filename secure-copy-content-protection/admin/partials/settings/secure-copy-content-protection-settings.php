@@ -659,267 +659,287 @@ $sccp_sub_bg_image_position_mobile = isset( $subscribe['sub_bg_image_position_mo
                         <hr>
                         <div class="form-group row">
                             <div class="col-sm-12">
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_first_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's first name that was filled in their WordPress site during registration.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_last_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's last name that was filled in their WordPress site during registration.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p> 
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's email that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_display_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's display name that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p> 
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_nickname%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's nickname that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_roles%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's role(s) when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_website_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's website url that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_ip_address%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's IP address.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_id%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's ID when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_registered%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's registration date when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%admin_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the admin's email that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_nickname%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the post author's nickname that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Email of the author of the post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_display_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Display name of the author of the post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_first_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Last name of the author of the post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_last_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Last name of the author of the post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_website_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The website URL of the author of the post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_roles%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The role(s) of the author of the post when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_id%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The ID of the current post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Post title of the current post.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_date%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current date.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_time%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current time.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_day%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current day.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_month%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current month.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_page_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Prints a title to the web page on which the tooltip is running.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The title of the website.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_description%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The description of the website.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%home_page_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The URL of the home page.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_user_ip%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current user's IP no matter whether they are a logged-in user or a guest. Please note, that this message variable will return empty, if 'Do not store IP addresses' is ticked from General Settings>General>Users IP addresses.", 'secure-copy-content-protection' ); ?>
-                                    </span>
-                                </p>
+                            	<fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('General Message Variables','secure-copy-content-protection'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_date%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "It will show the current date.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%home_page_url%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The URL of the home page.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%admin_email%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "Shows the admin's email that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_title%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The title of the website.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_description%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The description of the website.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+                            	</fieldset><!-- General Message Variables -->
+                            	<hr>
+                            	<fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('User Message Variables','secure-copy-content-protection'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_first_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's first name that was filled in their WordPress site during registration.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_last_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's last name that was filled in their WordPress site during registration.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p> 
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_email%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's email that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_display_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's display name that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p> 
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_nickname%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's nickname that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_roles%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's role(s) when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_website_url%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's website url that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_ip_address%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's IP address.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_id%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's ID when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_registered%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The user's registration date when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+                                </fieldset><!-- User Message Variables -->
+                                <hr>
+                                <fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('Copy Protection Message Variables','secure-copy-content-protection'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_nickname%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "Shows the post author's nickname that was filled in their WordPress profile.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_email%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The Email of the author of the post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_display_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The Display name of the author of the post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_first_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The Last name of the author of the post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_last_name%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The Last name of the author of the post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_website_url%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The website URL of the author of the post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_roles%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The role(s) of the author of the post when logged-in. In case the user is not logged-in, the field will be empty.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_id%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The ID of the current post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_title%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "The Post title of the current post.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>                                
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_time%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "It will show the current time.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_day%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "It will show the current day.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_month%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "It will show the current month.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_page_title%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "Prints a title to the web page on which the tooltip is running.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>                          
+	                                <p class="vmessage">
+	                                    <strong>
+	                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_user_ip%%" />
+	                                    </strong>
+	                                    <span> - </span>
+	                                    <span style="font-size:18px;">
+	                                        <?php echo esc_html__( "Shows the current user's IP no matter whether they are a logged-in user or a guest. Please note, that this message variable will return empty, if 'Do not store IP addresses' is ticked from General Settings>General>Users IP addresses.", 'secure-copy-content-protection' ); ?>
+	                                    </span>
+	                                </p>
+                                </fieldset><!-- Copy Protection Message Variables -->
                             </div>
                         </div>
                     </div>

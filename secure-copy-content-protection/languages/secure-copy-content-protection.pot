@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Popup box\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-26 16:15+0400\n"
+"POT-Creation-Date: 2026-11-30 22:11+0400\n"
 "PO-Revision-Date: 2018-07-13 11:50+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -11,41 +11,41 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.8\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: __;_e;_n_noop:1,2;_x\n"
 "X-Poedit-Basepath: .\n"
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../admin/class-secure-copy-content-protection-actions.php:19
-#: ../admin/class-secure-copy-content-protection-actions.php:387
-#: ../admin/class-secure-copy-content-protection-actions.php:483
+#: ../admin/class-secure-copy-content-protection-actions.php:388
+#: ../admin/class-secure-copy-content-protection-actions.php:485
 #: ../includes/class-secure-copy-content-protection-activator.php:186
-#: ../public/class-secure-copy-content-protection-public.php:1360
+#: ../public/class-secure-copy-content-protection-public.php:1400
 msgid "You cannot copy content of this page"
 msgstr ""
 
 #: ../admin/class-secure-copy-content-protection-actions.php:136
 #: ../admin/partials/secure-copy-content-protection-admin-display.php:92
-#: ../public/class-secure-copy-content-protection-public.php:1664
+#: ../public/class-secure-copy-content-protection-public.php:1710
 msgid "Javascript not detected. Javascript required for this site to function. Please enable it in your browser settings and refresh this page."
 msgstr ""
 
 #: ../admin/class-secure-copy-content-protection-actions.php:192
 #: ../admin/partials/secure-copy-content-protection-admin-display.php:82
-#: ../public/class-secure-copy-content-protection-public.php:1158
+#: ../public/class-secure-copy-content-protection-public.php:1195
 msgid "You need to Enter right password"
 msgstr ""
 
 #: ../admin/class-secure-copy-content-protection-actions.php:194
 #: ../admin/partials/secure-copy-content-protection-admin-display.php:90
 #: ../public/class-secure-copy-content-protection-public.php:258
-#: ../public/class-secure-copy-content-protection-public.php:509
+#: ../public/class-secure-copy-content-protection-public.php:522
 msgid "Subscribe"
 msgstr ""
 
-#: ../admin/class-secure-copy-content-protection-actions.php:623
-#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:715
+#: ../admin/class-secure-copy-content-protection-actions.php:626
+#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:747
 #: ../admin/partials/subscribe/actions/secure-copy-content-protection-subscribe-actions.php:105
 msgid "Changes saved."
 msgstr ""
@@ -63,7 +63,7 @@ msgid "Error"
 msgstr ""
 
 #: ../admin/class-secure-copy-content-protection-admin.php:178
-#: ../includes/class-secure-copy-content-protection-data.php:1161
+#: ../includes/class-secure-copy-content-protection-data.php:1452
 msgid "Coupon code copied!"
 msgstr ""
 
@@ -353,10 +353,10 @@ msgid "Create contact forms, payment forms, surveys, and many more custom forms.
 msgstr ""
 
 #: ../admin/class-secure-copy-content-protection-admin.php:1818
-#: ../includes/class-secure-copy-content-protection-data.php:605
-#: ../includes/class-secure-copy-content-protection-data.php:1024
-#: ../includes/class-secure-copy-content-protection-data.php:1129
-#: ../includes/class-secure-copy-content-protection-data.php:2775
+#: ../includes/class-secure-copy-content-protection-data.php:896
+#: ../includes/class-secure-copy-content-protection-data.php:1315
+#: ../includes/class-secure-copy-content-protection-data.php:1420
+#: ../includes/class-secure-copy-content-protection-data.php:3066
 msgid "Buy Now"
 msgstr ""
 
@@ -436,129 +436,129 @@ msgstr ""
 msgid "Add Image"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:151
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:152
 msgid "There are no lists"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:280
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2779
-#: ../admin/partials/settings/secure-copy-content-protection-settings.php:3004
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:284
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2812
+#: ../admin/partials/settings/secure-copy-content-protection-settings.php:3177
 #: ../admin/partials/subscribe/secure-copy-content-protection-subscribe-display.php:49
 #: ../admin/partials/subscribe/secure-copy-content-protection-subscribe-display.php:190
 msgid "Save changes"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1747
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1751
 msgid "Mouse current position"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1748
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1752
 msgid "Mouse first position"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1749
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1753
 msgid "Center center"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1750
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1754
 msgid "Left top"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1751
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1755
 msgid "Left bottom"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1752
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1756
 msgid "Right top"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1753
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1757
 msgid "Right bottom"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1936
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1948
 msgid "Uppercase – Transforms all characters to uppercase"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1937
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1949
 msgid "Lowercase – Transforms all characters to lowercase"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1938
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1950
 msgid "Capitalize – Transforms the first character of each word to uppercase"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1962
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1974
 msgid "Normal – Default font weight"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1963
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1975
 msgid "Bold – Bold font weight"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1964
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1976
 msgid "Bolder – Bolder than parent element"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:1965
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:1977
 msgid "100-900 – Numeric font weights (100 is lightest, 900 is heaviest)"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2251
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2282
 msgid "None"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2252
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2283
 msgid "Solid"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2253
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2284
 msgid "Double"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2254
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2285
 msgid "Dotted"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2255
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2286
 msgid "Dashed"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2256
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2287
 msgid "Groove"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2257
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2288
 msgid "Ridge"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2258
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2289
 msgid "Inset"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2259
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2290
 msgid "Outset"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2652
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2685
 msgid "Integrations"
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2672
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2705
 #, php-format
 msgid "For enabling this option, please go to %1$s this%2$s page and fill all options."
 msgstr ""
 
-#: ../admin/partials/secure-copy-content-protection-admin-display.php:2757
+#: ../admin/partials/secure-copy-content-protection-admin-display.php:2790
 #, php-format
 msgid "For enabling this option, please go to %1$s this %2$s page and fill all options."
 msgstr ""
 
-#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:717
+#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:749
 msgid "SCCP attribute ."
 msgstr ""
 
-#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:719
+#: ../admin/partials/settings/secure-copy-content-protection-settings-actions.php:751
 msgid "SCCP attribute deleted."
 msgstr ""
 
@@ -567,15 +567,15 @@ msgstr ""
 msgid "Add Icon"
 msgstr ""
 
-#: ../admin/partials/settings/secure-copy-content-protection-settings.php:614
+#: ../admin/partials/settings/secure-copy-content-protection-settings.php:641
 msgid "You can get your API key from your "
 msgstr ""
 
-#: ../admin/partials/settings/secure-copy-content-protection-settings.php:614
+#: ../admin/partials/settings/secure-copy-content-protection-settings.php:641
 msgid "Account Extras menu"
 msgstr ""
 
-#: ../admin/partials/settings/secure-copy-content-protection-settings.php:1788
+#: ../admin/partials/settings/secure-copy-content-protection-settings.php:1890
 msgid "Specify button size."
 msgstr ""
 
@@ -587,221 +587,230 @@ msgstr ""
 msgid "SCCP subscribe deleted."
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:309
+#: ../includes/class-secure-copy-content-protection-data.php:327
+#, php-format
+msgid "Copy coupon code %s"
+msgstr ""
+
+#: ../includes/class-secure-copy-content-protection-data.php:377
+#: ../includes/class-secure-copy-content-protection-data.php:471
+#: ../includes/class-secure-copy-content-protection-data.php:562
+msgid "Coupon code copied"
+msgstr ""
+
+#: ../includes/class-secure-copy-content-protection-data.php:600
 msgid "<span><a href='https://wordpress.org/plugins/chart-builder/' target='_blank' style='color:#98FBA6; text-decoration: underline;'>Chart Builder</a></span> Plugin is launched"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:312
+#: ../includes/class-secure-copy-content-protection-data.php:603
 msgid "Chartify plugin allows you to create beautiful charts and graphs easily and quickly."
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:328
+#: ../includes/class-secure-copy-content-protection-data.php:619
 msgid "Install Now !"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:353
-#: ../includes/class-secure-copy-content-protection-data.php:447
-#: ../includes/class-secure-copy-content-protection-data.php:2669
+#: ../includes/class-secure-copy-content-protection-data.php:644
+#: ../includes/class-secure-copy-content-protection-data.php:738
+#: ../includes/class-secure-copy-content-protection-data.php:2960
 msgid "Offer ends in:"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:357
-#: ../includes/class-secure-copy-content-protection-data.php:451
-#: ../includes/class-secure-copy-content-protection-data.php:580
-#: ../includes/class-secure-copy-content-protection-data.php:1568
-#: ../includes/class-secure-copy-content-protection-data.php:3073
-#: ../includes/class-secure-copy-content-protection-data.php:3131
+#: ../includes/class-secure-copy-content-protection-data.php:648
+#: ../includes/class-secure-copy-content-protection-data.php:742
+#: ../includes/class-secure-copy-content-protection-data.php:871
+#: ../includes/class-secure-copy-content-protection-data.php:1859
+#: ../includes/class-secure-copy-content-protection-data.php:3364
+#: ../includes/class-secure-copy-content-protection-data.php:3422
 msgid "Days"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:358
-#: ../includes/class-secure-copy-content-protection-data.php:452
-#: ../includes/class-secure-copy-content-protection-data.php:581
-#: ../includes/class-secure-copy-content-protection-data.php:1569
-#: ../includes/class-secure-copy-content-protection-data.php:3074
-#: ../includes/class-secure-copy-content-protection-data.php:3132
+#: ../includes/class-secure-copy-content-protection-data.php:649
+#: ../includes/class-secure-copy-content-protection-data.php:743
+#: ../includes/class-secure-copy-content-protection-data.php:872
+#: ../includes/class-secure-copy-content-protection-data.php:1860
+#: ../includes/class-secure-copy-content-protection-data.php:3365
+#: ../includes/class-secure-copy-content-protection-data.php:3423
 msgid "Hours"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:359
-#: ../includes/class-secure-copy-content-protection-data.php:453
-#: ../includes/class-secure-copy-content-protection-data.php:582
-#: ../includes/class-secure-copy-content-protection-data.php:1570
-#: ../includes/class-secure-copy-content-protection-data.php:3075
-#: ../includes/class-secure-copy-content-protection-data.php:3133
+#: ../includes/class-secure-copy-content-protection-data.php:650
+#: ../includes/class-secure-copy-content-protection-data.php:744
+#: ../includes/class-secure-copy-content-protection-data.php:873
+#: ../includes/class-secure-copy-content-protection-data.php:1861
+#: ../includes/class-secure-copy-content-protection-data.php:3366
+#: ../includes/class-secure-copy-content-protection-data.php:3424
 msgid "Minutes"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:360
-#: ../includes/class-secure-copy-content-protection-data.php:454
-#: ../includes/class-secure-copy-content-protection-data.php:583
-#: ../includes/class-secure-copy-content-protection-data.php:1571
-#: ../includes/class-secure-copy-content-protection-data.php:3076
-#: ../includes/class-secure-copy-content-protection-data.php:3134
+#: ../includes/class-secure-copy-content-protection-data.php:651
+#: ../includes/class-secure-copy-content-protection-data.php:745
+#: ../includes/class-secure-copy-content-protection-data.php:874
+#: ../includes/class-secure-copy-content-protection-data.php:1862
+#: ../includes/class-secure-copy-content-protection-data.php:3367
+#: ../includes/class-secure-copy-content-protection-data.php:3425
 msgid "Seconds"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:380
+#: ../includes/class-secure-copy-content-protection-data.php:671
 msgid "<span><a href='https://ays-pro.com/school-bundle?utm_source=dashboard&utm_medium=sccp-free&utm_campaign=black-friday-mega-bundle-sale-banner' class='ays-sccp-black-friday-bundle-title-link' target='_blank'>Black Friday Sale</a></span>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:387
+#: ../includes/class-secure-copy-content-protection-data.php:678
 msgid "50% OFF"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:397
-#: ../includes/class-secure-copy-content-protection-data.php:495
-#: ../includes/class-secure-copy-content-protection-data.php:562
-#: ../includes/class-secure-copy-content-protection-data.php:989
-#: ../includes/class-secure-copy-content-protection-data.php:1139
-#: ../includes/class-secure-copy-content-protection-data.php:1761
-#: ../includes/class-secure-copy-content-protection-data.php:2348
-#: ../includes/class-secure-copy-content-protection-data.php:3156
+#: ../includes/class-secure-copy-content-protection-data.php:688
+#: ../includes/class-secure-copy-content-protection-data.php:786
+#: ../includes/class-secure-copy-content-protection-data.php:853
+#: ../includes/class-secure-copy-content-protection-data.php:1280
+#: ../includes/class-secure-copy-content-protection-data.php:1430
+#: ../includes/class-secure-copy-content-protection-data.php:2052
+#: ../includes/class-secure-copy-content-protection-data.php:2639
+#: ../includes/class-secure-copy-content-protection-data.php:3447
 msgid "Dismiss ad"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:410
+#: ../includes/class-secure-copy-content-protection-data.php:701
 msgid "School Bundle"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:416
-#: ../includes/class-secure-copy-content-protection-data.php:516
-#: ../includes/class-secure-copy-content-protection-data.php:1585
-#: ../includes/class-secure-copy-content-protection-data.php:3090
+#: ../includes/class-secure-copy-content-protection-data.php:707
+#: ../includes/class-secure-copy-content-protection-data.php:807
+#: ../includes/class-secure-copy-content-protection-data.php:1876
+#: ../includes/class-secure-copy-content-protection-data.php:3381
 msgid "Get Your Deal"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:418
-#: ../includes/class-secure-copy-content-protection-data.php:518
-#: ../includes/class-secure-copy-content-protection-data.php:607
-#: ../includes/class-secure-copy-content-protection-data.php:1026
-#: ../includes/class-secure-copy-content-protection-data.php:2694
-#: ../includes/class-secure-copy-content-protection-data.php:2777
+#: ../includes/class-secure-copy-content-protection-data.php:709
+#: ../includes/class-secure-copy-content-protection-data.php:809
+#: ../includes/class-secure-copy-content-protection-data.php:898
+#: ../includes/class-secure-copy-content-protection-data.php:1317
+#: ../includes/class-secure-copy-content-protection-data.php:2985
+#: ../includes/class-secure-copy-content-protection-data.php:3068
 msgid "One-time payment"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:476
+#: ../includes/class-secure-copy-content-protection-data.php:767
 msgid "Christmas Sale"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:485
-#, no-php-format
+#: ../includes/class-secure-copy-content-protection-data.php:776
 msgid "20% Extra OFF"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:511
-#, no-php-format
+#: ../includes/class-secure-copy-content-protection-data.php:802
 msgid "20% Extra Discount Coupon"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:543
+#: ../includes/class-secure-copy-content-protection-data.php:834
 msgid "<span><a href='"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:549
-#: ../includes/class-secure-copy-content-protection-data.php:972
+#: ../includes/class-secure-copy-content-protection-data.php:840
+#: ../includes/class-secure-copy-content-protection-data.php:1263
 msgid "30 Day Money Back Guarantee"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:965
+#: ../includes/class-secure-copy-content-protection-data.php:1256
 #, php-format
 msgid "%1$s Photography Bundle %2$s"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1107
-#: ../includes/class-secure-copy-content-protection-data.php:3061
-#: ../includes/class-secure-copy-content-protection-data.php:3123
+#: ../includes/class-secure-copy-content-protection-data.php:1398
+#: ../includes/class-secure-copy-content-protection-data.php:3352
+#: ../includes/class-secure-copy-content-protection-data.php:3414
 #: ../includes/class-secure-copy-content-protection-feedback.php:129
 msgid "Secure Copy Content Protection"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1111
+#: ../includes/class-secure-copy-content-protection-data.php:1402
 msgid "CHRISTMAS SPECIAL"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1117
+#: ../includes/class-secure-copy-content-protection-data.php:1408
 msgid "Limited time offer"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1121
-#: ../includes/class-secure-copy-content-protection-data.php:2319
+#: ../includes/class-secure-copy-content-protection-data.php:1412
+#: ../includes/class-secure-copy-content-protection-data.php:2610
 msgid "Click to copy"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1542
+#: ../includes/class-secure-copy-content-protection-data.php:1833
 msgid "Coupon Code"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1705
+#: ../includes/class-secure-copy-content-protection-data.php:1996
 msgid "days"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1710
+#: ../includes/class-secure-copy-content-protection-data.php:2001
 msgid "hours"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1715
+#: ../includes/class-secure-copy-content-protection-data.php:2006
 msgid "minutes"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:1720
+#: ../includes/class-secure-copy-content-protection-data.php:2011
 msgid "seconds"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2312
+#: ../includes/class-secure-copy-content-protection-data.php:2603
 #, php-format
 msgid "Get the Pro Version of %s Secure Copy Content Protection%s – 20%% OFF"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2313
+#: ../includes/class-secure-copy-content-protection-data.php:2604
 msgid "Unlock advanced features + 30 day Money Back Guarantee"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2328
+#: ../includes/class-secure-copy-content-protection-data.php:2619
 msgid "Only"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2328
+#: ../includes/class-secure-copy-content-protection-data.php:2619
 msgid "of 50 discounted licenses left"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2340
+#: ../includes/class-secure-copy-content-protection-data.php:2631
 msgid "Upgrade Now"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2693
-#: ../includes/class-secure-copy-content-protection-data.php:2843
-#: ../includes/class-secure-copy-content-protection-data.php:2892
-#: ../includes/class-secure-copy-content-protection-data.php:2950
-#: ../includes/class-secure-copy-content-protection-data.php:3027
+#: ../includes/class-secure-copy-content-protection-data.php:2984
+#: ../includes/class-secure-copy-content-protection-data.php:3134
+#: ../includes/class-secure-copy-content-protection-data.php:3183
+#: ../includes/class-secure-copy-content-protection-data.php:3241
+#: ../includes/class-secure-copy-content-protection-data.php:3318
 msgid "Buy Now !"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2728
+#: ../includes/class-secure-copy-content-protection-data.php:3019
 msgid "30 Days Money Back Guarantee"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2806
+#: ../includes/class-secure-copy-content-protection-data.php:3097
 msgid "Limited Time <span class='ays-sccp-dicount-wrap-color'>50%</span> SALE on <br><span><a href='https://ays-pro.com/school-bundle?utm_source=dashboard-school&utm_medium=free-school&utm_campaign=sccp-school' target='_blank' class='ays-sccp-dicount-wrap-color ays-sccp-dicount-wrap-text-decoration' style='display:block;'>School Bundle</a></span> (Quiz + Copy + Poll + Personal Dictionary)!"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2810
+#: ../includes/class-secure-copy-content-protection-data.php:3101
 msgid "Hurry up! <a href='https://ays-pro.com/school-bundle?utm_source=dashboard-school&utm_medium=free-school&utm_campaign=sccp-school' target='_blank'>Check it out!</a>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2874
+#: ../includes/class-secure-copy-content-protection-data.php:3165
 msgid "Spring is here! <span class='ays-sccp-dicount-wrap-color'>50%</span> SALE on <span><a href='https://ays-pro.com/spring-bundle' target='_blank' class='ays-sccp-dicount-wrap-color ays-sccp-dicount-wrap-text-decoration'>Spring Bundle</a></span><span style='display: block;'>Quiz + Popup + Copy</span>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2911
+#: ../includes/class-secure-copy-content-protection-data.php:3202
 msgid "Limited Time <span class='ays-sccp-dicount-wrap-color'>60%</span> SALE on <br><span><a href='https://ays-pro.com/huge-bundle/' target='_blank' class='ays-sccp-dicount-wrap-color ays-sccp-dicount-wrap-text-decoration'>Huge Bundle</a></span> (All Plugins)"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2917
+#: ../includes/class-secure-copy-content-protection-data.php:3208
 msgid "Hurry up! <a href='https://ays-pro.com/huge-bundle/' target='_blank'>Check it out!</a>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2979
+#: ../includes/class-secure-copy-content-protection-data.php:3270
 msgid ""
 "Limited Time \n"
 "                            <span class='ays-sccp-dicount-wrap-color-helloween' style='color:#b2ff00;'>20%</span> \n"
@@ -816,7 +825,7 @@ msgid ""
 "                            </span>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:2992
+#: ../includes/class-secure-copy-content-protection-data.php:3283
 msgid ""
 "Hurry up! \n"
 "                                                <a href='https://ays-pro.com/wordpress/secure-copy-content-protection?utm_source=dashboard-sccp&utm_medium=free-sccp&utm_campaign=sale-banner-sccp' target='_blank' style='color:#ffc700;'>\n"
@@ -824,25 +833,24 @@ msgid ""
 "                                                </a>"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:3060
-#: ../includes/class-secure-copy-content-protection-data.php:3122
+#: ../includes/class-secure-copy-content-protection-data.php:3351
+#: ../includes/class-secure-copy-content-protection-data.php:3413
 msgid "Limited Time"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:3060
+#: ../includes/class-secure-copy-content-protection-data.php:3351
 msgid "Sale"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:3065
-#, no-php-format
+#: ../includes/class-secure-copy-content-protection-data.php:3356
 msgid "20% off"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:3122
+#: ../includes/class-secure-copy-content-protection-data.php:3413
 msgid "20%"
 msgstr ""
 
-#: ../includes/class-secure-copy-content-protection-data.php:3148
+#: ../includes/class-secure-copy-content-protection-data.php:3439
 msgid "BUY NOW!"
 msgstr ""
 
@@ -903,19 +911,19 @@ msgstr ""
 msgid "Result deleted."
 msgstr ""
 
-#: ../public/class-secure-copy-content-protection-public.php:489
+#: ../public/class-secure-copy-content-protection-public.php:502
 msgid "Type your email address"
 msgstr ""
 
-#: ../public/class-secure-copy-content-protection-public.php:492
+#: ../public/class-secure-copy-content-protection-public.php:505
 msgid "Type your name"
 msgstr ""
 
-#: ../public/class-secure-copy-content-protection-public.php:829
+#: ../public/class-secure-copy-content-protection-public.php:843
 msgid "Submit"
 msgstr ""
 
-#: ../public/class-secure-copy-content-protection-public.php:843
+#: ../public/class-secure-copy-content-protection-public.php:857
 msgid "Password"
 msgstr ""
 
