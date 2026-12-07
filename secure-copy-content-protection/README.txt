@@ -3,8 +3,8 @@ Contributors: ays-pro
 Donate link: https://ays-pro.com/wordpress/secure-copy-content-protection
 Tags: content copy protection, content protection, copy protection, copyright, disable right click
 Requires at least: 4.0
-Tested up to: 7.1
-Stable tag: 5.3.6
+Tested up to: 7.2
+Stable tag: 5.3.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -262,6 +262,10 @@ Sure, you can! You can add your preferred CSS selector(s) and they will not be p
 
 
 == Changelog ==
+
+= 5.3.7 ( Dec 08, 2026 ) =
+* Improved: Made some changes to the admin dashboard
+* Tested: Compatible up to WordPress 7.2
 
 = 5.3.6 ( Dec 01, 2026 ) =
 * Improved: Some changes on the admin dashboard
